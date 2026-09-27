@@ -4,6 +4,10 @@ Employee Records Portal is a Laravel-based employee management application. It p
 
 Admins can view the full employee table, search and sort records, register new employees, edit employee details, and delete employee records. Employee users can log in and view their own employee record.
 
+## Demo Video
+
+Watch the project demo video [here](https://youtu.be/fX4rUO2UMOY).
+
 ## Features
 
 - User authentication powered by Laravel Breeze
